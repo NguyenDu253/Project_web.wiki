@@ -2,6 +2,7 @@
 ## Database
  * Cơ sở dữ liệu (Database) là tập hợp có tổ chức của các dữ liệu được lưu trữ trên máy tính nhằm phục vụ cho việc lưu trữ, quản lý và truy xuất thông tin một cách có hệ thống và hiệu quả.
  * Cơ sở dữ liệu là nền tảng quan trọng của mọi hệ thống phần mềm, từ ứng dụng web, di động cho đến hệ thống doanh nghiệp.
+
 ![alt](https://private-user-images.githubusercontent.com/208568109/502604082-d4b41b95-4d69-4f1c-b841-88b443f82367.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjA3MTE0MDgsIm5iZiI6MTc2MDcxMTEwOCwicGF0aCI6Ii8yMDg1NjgxMDkvNTAyNjA0MDgyLWQ0YjQxYjk1LTRkNjktNGYxYy1iODQxLTg4YjQ0M2Y4MjM2Ny5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUxMDE3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MTAxN1QxNDI1MDhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lYWU4NjdmYTQ5ZDIyYjhkYzc3NzA0MWY4NTFhMDg0Y2ZmMTBhMTdhMTMyNjIzOGIxZjhhNjhiM2EzZTM3NzkyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.vcD0HQl-lAW79A0__wG-vNa3btXfp3XayRICRmH_NEs)
 ## Model
 1. Khái niệm:
