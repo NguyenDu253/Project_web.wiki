@@ -95,8 +95,8 @@ class CreateTopicsTable extends Migration{
     }
 }
 ```
-#User story 10
-##Eloquent ORM
+# User story 10
+## Eloquent ORM
 1. Khái niệm:
 * Eloquent ORM (Object-Relational Mapping) là thư viện ORM mặc định của Laravel, giúp lập trình viên thao tác với cơ sở dữ liệu thông qua mô hình hướng đối tượng.
 * Thay vì phải viết truy vấn SQL thủ công (SELECT, INSERT, UPDATE, DELETE), Eloquent cho phép làm việc trực tiếp với Model — mỗi model đại diện cho một bảng trong cơ sở dữ liệu.
